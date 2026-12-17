@@ -1,0 +1,30 @@
+{
+  "name": "socratic-sql",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "prebuild": "mkdir -p public/ort && cp node_modules/sql.js/dist/sql-wasm.wasm public/sql-wasm.wasm && cp node_modules/onnxruntime-web/dist/ort-wasm-simd-threaded.wasm public/ort/ort-wasm-simd-threaded.wasm",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^1.93.0",
+    "onnxruntime-web": "^1.31.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sql.js": "^1.17.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/sql.js": "^1.16.1",
+    "@vitejs/plugin-react": "^6.3.1",
+    "oxlint": "^1.97.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.3"
+  }
+}

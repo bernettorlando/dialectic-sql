@@ -1,0 +1,20 @@
+# Dependencies & Build
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# ML virtualenv & intermediate fp32 artifacts (keep exported INT8 model in public/models/)
+ml/.venv/
+ml/data/
+ml/*.onnx
+ml/__pycache__/
+
+# Large node_modules-copied WASM binaries (restored automatically by npm run prebuild)
+public/ort/
+public/sql-wasm.wasm
+
+# Editors & OS
+.DS_Store
+.vscode/
+.idea/
